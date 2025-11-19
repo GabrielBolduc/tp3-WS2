@@ -1,3 +1,11 @@
+GIT
+  remote: https://github.com/faker-ruby/faker.git
+  revision: 94adefd06870ea9568a05a4f3aecd51307add268
+  branch: main
+  specs:
+    faker (3.5.2)
+      i18n (>= 1.8.11, < 2)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -82,7 +90,7 @@ GEM
     bindex (0.8.1)
     bootsnap (1.18.6)
       msgpack (~> 1.2)
-    brakeman (7.1.0)
+    brakeman (7.1.1)
       racc
     builder (3.3.0)
     capybara (3.40.0)
@@ -362,6 +370,7 @@ DEPENDENCIES
   brakeman
   capybara
   debug
+  faker!
   importmap-rails
   jbuilder
   kamal
